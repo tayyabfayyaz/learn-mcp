@@ -22,3 +22,7 @@ Checked on 2026-11-29.
 | 5. SQL basics | | |
 | 6. Keeping secrets safe | | |
 | 7. Working with Claude in a Claude project | | |
+
+## Terminal notes
+
+echo print the next new line not previous so at here echo print a new line just it is empty so this reason you can see 'empty gap' between your command and next promt.
