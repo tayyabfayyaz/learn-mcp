@@ -1,0 +1,3 @@
+# Copy this file to .dev.vars (which Git ignores) and put in a real value.
+# A long random string, for example from: node -e "console.log(crypto.randomUUID()+crypto.randomUUID())"
+BETTER_AUTH_SECRET=replace-with-a-long-random-string
