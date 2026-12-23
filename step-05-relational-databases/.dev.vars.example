@@ -1,0 +1,7 @@
+# Copy this file to .dev.vars (which Git ignores) and put in a real value.
+# A long random string, for example from: node -e "console.log(crypto.randomUUID()+crypto.randomUUID())"
+BETTER_AUTH_SECRET=replace-with-a-long-random-string
+
+# Neon: the POOLED connection string of your dev branch (Connection pooling on; the host has -pooler in it).
+# Migrations use the direct string instead, in .env.dev and .env.step-05 (see scripts/migrate.ts).
+DATABASE_URL=postgresql://USER:PASSWORD@YOUR-DEV-ENDPOINT-pooler.REGION.aws.neon.tech/neondb?sslmode=require
